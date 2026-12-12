@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail film · Cineo</title>
+  <meta name="description" content="Cineo membantu kamu memilih film dari rating IMDb dan Rotten Tomatoes dalam satu tempat.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="detail">
+  <a class="skip-link" href="#konten">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigasi utama">
+      <a class="logo" href="index.html" aria-label="Cineo, ke beranda">
+        <img src="assets/icons/logo.svg" alt="" width="36" height="36">
+        <span><strong>Cineo</strong><small>Rekomendasi film</small></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span data-icon="home"></span>Beranda</a></li>
+        <li><a href="jelajah.html" aria-current="page"><span data-icon="compass"></span>Jelajah</a></li>
+        <li><a href="daftar.html"><span data-icon="bookmark"></span>Daftar Tonton <span class="nav-count" hidden></span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="konten" tabindex="-1">
+
+    <div class="container">
+      <nav aria-label="Lokasi halaman">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="jelajah.html">Jelajah</a></li>
+          <li aria-current="page" id="crumb-judul">Detail film</li>
+        </ol>
+      </nav>
+      <div id="detail"></div>
+    </div>
+
+    <section class="section" aria-labelledby="judul-mirip">
+      <div class="container">
+        <div class="section-head">
+          <div><h2 id="judul-mirip">Film serupa</h2><p>Genre yang mirip, diurutkan dari skor tertinggi.</p></div>
+        </div>
+        <div class="film-grid" id="mirip"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p><strong>Cineo</strong> · Rekomendasi film dari rating IMDb dan Rotten Tomatoes.</p>
+      <p>Tekan <kbd>/</kbd> untuk mencari film dari halaman mana pun.</p>
+      <p>&copy; <span id="tahun">2026</span> Tugas HCI. Data rating hanya untuk keperluan belajar.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

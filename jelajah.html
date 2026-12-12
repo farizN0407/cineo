@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jelajah film · Cineo</title>
+  <meta name="description" content="Cineo membantu kamu memilih film dari rating IMDb dan Rotten Tomatoes dalam satu tempat.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="jelajah">
+  <a class="skip-link" href="#konten">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigasi utama">
+      <a class="logo" href="index.html" aria-label="Cineo, ke beranda">
+        <img src="assets/icons/logo.svg" alt="" width="36" height="36">
+        <span><strong>Cineo</strong><small>Rekomendasi film</small></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span data-icon="home"></span>Beranda</a></li>
+        <li><a href="jelajah.html" aria-current="page"><span data-icon="compass"></span>Jelajah</a></li>
+        <li><a href="daftar.html"><span data-icon="bookmark"></span>Daftar Tonton <span class="nav-count" hidden></span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="konten" tabindex="-1">
+
+    <div class="container">
+      <header class="page-head">
+        <h1>Jelajah film</h1>
+        <p>Cari, saring, dan urutkan film sesuai selera kamu.</p>
+      </header>
+
+      <form class="panel" id="form-jelajah" role="search">
+        <div class="filters">
+          <div class="f-search">
+            <label for="cari">Cari judul atau sutradara</label>
+            <div class="search-box">
+              <span data-icon="search"></span>
+              <input type="search" id="cari" placeholder="Contoh: Inception atau Nolan" autocomplete="off">
+              <button type="button" class="clear-btn" hidden>Hapus</button>
+              <kbd title="Tekan / untuk mencari">/</kbd>
+            </div>
+          </div>
+          <div>
+            <label for="durasi">Durasi</label>
+            <select id="durasi">
+              <option value="">Semua durasi</option>
+              <option value="100">Maks. 1 j 40 m</option>
+              <option value="120">Maks. 2 jam</option>
+              <option value="150">Maks. 2 j 30 m</option>
+            </select>
+          </div>
+          <div>
+            <label for="urut">Urutkan</label>
+            <select id="urut">
+              <option value="skor">Skor Cineo tertinggi</option>
+              <option value="imdb">IMDb tertinggi</option>
+              <option value="rt">Rotten Tomatoes tertinggi</option>
+              <option value="baru">Tahun terbaru</option>
+              <option value="pendek">Durasi terpendek</option>
+              <option value="judul">Judul (A–Z)</option>
+            </select>
+          </div>
+        </div>
+        <fieldset class="filters-genre" style="border:0;padding:0;margin-inline:0">
+          <legend style="font-weight:650;font-size:.92rem;margin-bottom:.45rem">Genre</legend>
+          <div class="chips" id="genre-chips"></div>
+        </fieldset>
+      </form>
+
+      <div class="result-bar">
+        <p id="jumlah" role="status" aria-live="polite"></p>
+        <button type="button" class="btn btn-text btn-sm" id="reset" hidden><span data-icon="reset"></span>Hapus semua filter</button>
+      </div>
+      <div id="hasil"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p><strong>Cineo</strong> · Rekomendasi film dari rating IMDb dan Rotten Tomatoes.</p>
+      <p>Tekan <kbd>/</kbd> untuk mencari film dari halaman mana pun.</p>
+      <p>&copy; <span id="tahun">2026</span> Tugas HCI. Data rating hanya untuk keperluan belajar.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
